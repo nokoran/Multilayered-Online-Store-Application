@@ -1,0 +1,343 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Application</name>
+    </assembly>
+    <members>
+        <member name="T:Application.IConsole">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Application.IConsole.Write(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="message"></param>
+        </member>
+        <member name="M:Application.IConsole.WriteLine(System.String)">
+            <summary>
+            Writes line into console.
+            </summary>
+            <param name="message"></param>
+        </member>
+        <member name="M:Application.IConsole.ReadLine">
+            <summary>
+            Reads input from console.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:Application.Menus.AdminMenu">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.#ctor(ConsoleEShop.IRepository,Application.IConsole,ConsoleEShop.Models.User)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="console"></param>
+            <param name="user"></param>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.SeeUsersInfo">
+            <summary>Returns the users information.</summary>
+            <returns>
+              <br />
+            </returns>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.ChangeUserPassword">
+            <summary>Changes the user password.</summary>
+            <returns>
+              <br />
+            </returns>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.AddProduct">
+            <summary>Creates new product.</summary>
+            <returns>
+              <br />
+            </returns>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.ModifyProduct">
+            <summary>Modifies the product.</summary>
+            <returns>
+              <br />
+            </returns>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.SeeOrdersOfUser">
+            <summary>Returns the orders of user.</summary>
+            <returns>
+              <br />
+            </returns>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.UserExists(System.Int32)">
+            <summary>
+            Checks if user exists.
+            </summary>
+            <param name="userId"></param>
+            <returns>bool</returns>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.ChangeOrderStatus">
+            <summary>
+            Changes the order status.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.GetOptionDict">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.AdminMenu.PrintOptions">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Application.Menus.GuestMenu">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.#ctor(ConsoleEShop.IRepository,Application.IConsole)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="console"></param>
+        </member>
+        <member name="P:Application.Menus.GuestMenu.IsActive">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Application.Menus.GuestMenu.LogInHendler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="E:Application.Menus.GuestMenu.NotifyOfLogginIn">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.SeeProducts">
+            <summary>
+            Shows the product list.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.GetStringOfEnumerable``1(System.Collections.Generic.IEnumerable{``0})">
+            <summary>
+            Turns Enumerable of type T into a string.
+            </summary>
+            <param name="enumer"></param>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.FindProdByName">
+            <summary>
+            Returns products with corresponding name.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.LogIn">
+            <summary>
+            Starts procedure of Logging In.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.Register">
+            <summary>
+            Starts procedure of Registering.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.Exit">
+            <summary>
+            Exits the current window.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.ChooseOptions">
+            <summary>
+            Main user interaction mechanism.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.ExecuteOption(System.String)">
+            <summary>
+            Executes the logic corresponding to chosen option.
+            </summary>
+            <param name="opt"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.GetOption">
+            <summary>
+            Reads the input of user.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.GuestMenu.PrintOptions">
+            <summary>
+            Shows options to choose from.
+            </summary>
+        </member>
+        <member name="T:Application.Menus.UserMenu">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Application.Menus.UserMenu.User">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Application.Menus.UserMenu.#ctor(ConsoleEShop.IRepository,Application.IConsole,ConsoleEShop.Models.User)">
+            <summary>
+            
+            </summary>
+            <param name="repo"></param>
+            <param name="console"></param>
+            <param name="user"></param>
+        </member>
+        <member name="P:Application.Menus.UserMenu.IsActive">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Application.Menus.UserMenu.LogOutHendler">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="E:Application.Menus.UserMenu.NotifyOfLoggingOut">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Application.Menus.UserMenu.SeeProducts">
+            <summary>
+            Shows the product list.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.GetStringOfEnumerable``1(System.Collections.Generic.IEnumerable{``0})">
+            <summary>
+            Turns Enumerable of type T into a string.
+            </summary>
+            <param name="enumer"></param>
+            <typeparam name="T"></typeparam>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.FindProdByName">
+            <summary>
+            Returns products with corresponding name.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.AddToCart">
+            <summary>
+            Adds chosen product to cart.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.PresentInCart(System.String)">
+            <summary>
+            Checks if product is already present in cart.
+            </summary>
+            <param name="name"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.ShowCart">
+            <summary>
+            Shows the cart.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.ConfirmOrder">
+            <summary>
+            Confirms order.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.EmptyCart">
+            <summary>
+            Makes the cart empty.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.SeeOrderHistory">
+            <summary>
+            Shows current user's order history.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.SetStatusReceived">
+            <summary>
+            Sets chosen order's status to "Received"
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.CancelOrder">
+            <summary>
+            Cancels the order.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.ChangePassword">
+            <summary>
+            Changes current user's password.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.CheckBalance">
+            <summary>
+            Shows current user's balance.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.LogOut">
+            <summary>
+            Logs out of account
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.Exit">
+            <summary>
+            Exits current window.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.GetOptionDict">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.PrintOptions">
+            <summary>
+            Shows options to choose from.
+            </summary>
+        </member>
+        <member name="M:Application.Menus.UserMenu.ChooseOptions">
+            <summary>
+            Main user interaction mechanism.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.GetOption">
+            <summary>
+            Reads the input of user.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Application.Menus.UserMenu.ExecuteOption(System.String)">
+            <summary>
+            Executes the logic corresponding to chosen option.
+            </summary>
+            <param name="opt"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>
